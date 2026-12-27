@@ -62,3 +62,4 @@ Set up the password generator defaults on day one, length, symbols, no ambiguous
 Secrets 4 Mac Pro is a product of its respective vendor. macOS, iCloud and Windows are trademarks of their owners. Feature availability and sync behavior can differ between releases, so check the vendor documentation for the version you are running.
 
 <!-- m:c12a389f25 -->
+
